@@ -1,0 +1,6 @@
+openai>=1.0.0
+pageindex
+gradio>=5.0.0
+PyPDF2>=3.0.0
+PyMuPDF
+python-dotenv
